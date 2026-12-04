@@ -1,6 +1,10 @@
 {
   "厚労省": [
     {
+      "title": "採用情報（任期付職員（健康危機管理対策推進専門官）募集情報の取消し）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-torikeshi-kenkoukikikanritaisakusuishinsenmonkan.html"
+    },
+    {
       "title": "中央最低賃金審議会 (検討小委員会)",
       "link": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html"
     },
@@ -115,10 +119,6 @@
     {
       "title": "第278回社会保障審議会介護給付費分科会（Web会議）を開催します",
       "link": "https://www.mhlw.go.jp/stf/newpage_77687.html"
-    },
-    {
-      "title": "令和８年度医療機関等の経営状況に係る臨時調査について",
-      "link": "https://www.mhlw.go.jp/topics/2026/12/tp1202-1.html"
     }
   ]
 }
