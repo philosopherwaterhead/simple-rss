@@ -1,6 +1,18 @@
 {
   "厚労省": [
     {
+      "title": "毎月勤労統計調査ー2026（令和8）年10月分結果速報",
+      "link": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/2610p.html"
+    },
+    {
+      "title": "認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77887.html"
+    },
+    {
+      "title": "上野厚生労働大臣　閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77883.html"
+    },
+    {
       "title": "「第46回全国障害者技能競技大会（アビリンピック）」が閉幕しました",
       "link": "https://www.mhlw.go.jp/stf/newpage_77146.html"
     },
@@ -73,8 +85,8 @@
       "link": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html"
     },
     {
-      "title": "採用情報（任期付職員（健康危機管理対策推進専門官）募集情報の取消し）",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-torikeshi-kenkoukikikanritaisakusuishinsenmonkan.html"
+      "title": "第６回 医療関係職種の安定的な養成・確保に関する検討会：開催案内 ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77862.html"
     },
     {
       "title": "中央最低賃金審議会 (検討小委員会)",
@@ -107,18 +119,6 @@
     {
       "title": "ロシア連邦政府等から提供された抑留者に関する資料について（資料の一覧や死亡者名簿が閲覧できます） ",
       "link": "https://www.mhlw.go.jp/topics/bukyoku/syakai/soren/index.html"
-    },
-    {
-      "title": "「グッドキャリア企業アワード2026」受賞企業の好事例集を掲載しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/c_award_jirei.html"
-    },
-    {
-      "title": "インフルエンザに関する報道発表資料を更新しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html"
-    },
-    {
-      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html"
     }
   ]
 }
