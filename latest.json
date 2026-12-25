@@ -1,6 +1,54 @@
 {
   "厚労省": [
     {
+      "title": "インフルエンザに関する報道発表資料を更新しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html"
+    },
+    {
+      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html"
+    },
+    {
+      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html"
+    },
+    {
+      "title": "インフルエンザの発生状況を更新しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html"
+    },
+    {
+      "title": "令和９年度厚生労働省関係税制改正について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78365.html"
+    },
+    {
+      "title": "令和９年度　厚生労働省機構・定員査定について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78322.html"
+    },
+    {
+      "title": "令和９年度厚生労働省所管予算案関係",
+      "link": "https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/index.html"
+    },
+    {
+      "title": "令和８年度厚生労働省第二次補正予算案の概要",
+      "link": "https://www.mhlw.go.jp/wp/yosan/yosan/26hosei/index.html"
+    },
+    {
+      "title": "令和９年度厚生労働科学研究費補助金（食品の安全確保推進研究推進事業）の公募について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78355.html"
+    },
+    {
+      "title": "令和9年度　厚生労働科学研究費補助金公募要項（1次）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78226.html"
+    },
+    {
+      "title": "採用情報（期間業務職員（健康・生活衛生局）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01.html"
+    },
+    {
+      "title": "一般職業紹介状況(令和8年11月分)について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78177.html"
+    },
+    {
       "title": "第１４回社会保障審議会年金記録訂正分科会資料",
       "link": "https://www.mhlw.go.jp/stf/shingi2/newpage_00324.html"
     },
@@ -71,54 +119,6 @@
     {
       "title": "第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました",
       "link": "https://www.mhlw.go.jp/stf/newpage_78311.html"
-    },
-    {
-      "title": "医療関係職種の安定的な養成・確保に関する検討会：中間とりまとめ",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78305.html"
-    },
-    {
-      "title": "委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78189.html"
-    },
-    {
-      "title": "介護給付費等実態統計月報（令和８（2026）年９月審査分）",
-      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/09.html"
-    },
-    {
-      "title": "薬事工業生産動態統計令和７年年報について",
-      "link": "https://www.mhlw.go.jp/toukei/list/105-1c.html"
-    },
-    {
-      "title": "食品に関するリスクコミュニケーション「輸入食品の安全性確保に関する意見交換会」を開催します",
-      "link": "https://www.mhlw.go.jp/stf/houdou/1111212865_00045.html"
-    },
-    {
-      "title": "令和７（2025）年社会福祉施設等調査の概況",
-      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/fukushi/25/index.html"
-    },
-    {
-      "title": "労災保険料の算定に用いる労災保険率等の改定を行います",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77913.html"
-    },
-    {
-      "title": "医師国家試験改善検討部会報告書について - (1)",
-      "link": "https://www.mhlw.go.jp/stf/shingi2/0000079679_00004.html"
-    },
-    {
-      "title": "厚生科学審議会 (疾病対策部会臓器移植委員会)",
-      "link": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127745.html"
-    },
-    {
-      "title": "第７回がんゲノム医療中核拠点病院等の指定に関する検討会（資料）",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78267.html"
-    },
-    {
-      "title": "採用情報（任期付職員（医療安全対策専門官）募集情報）",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-iryouanzentaisakusenmonkan.html"
-    },
-    {
-      "title": "採用情報（任期付職員（国際課国際保健・協力室主査）募集情報）",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-kokusaikakokusaihokenkyouryokusitsusyusa.0007html"
     }
   ]
 }
