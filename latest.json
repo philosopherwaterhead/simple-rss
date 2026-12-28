@@ -1,6 +1,30 @@
 {
   "厚労省": [
     {
+      "title": "第４８回がん検診のあり方に関する検討会（議事要旨）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78424.html"
+    },
+    {
+      "title": "薬剤師免許の申請手続き等について",
+      "link": "https://www.mhlw.go.jp/bunya/iyakuhin/yakuzaishi/menkyo.html"
+    },
+    {
+      "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html"
+    },
+    {
+      "title": "採用情報（期間業務職員（職業安定局） )募集情報",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-syokugyouanteikyoku.html"
+    },
+    {
+      "title": "採用情報（非常勤職員（労働基準局）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-roudoukijunkyoku.html"
+    },
+    {
+      "title": "採用情報（期間業務職員（保険局）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-hokenkyoku02.html"
+    },
+    {
       "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
       "link": "https://www.mhlw.go.jp/stf/newpage_78404.html"
     },
@@ -95,30 +119,6 @@
     {
       "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
       "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html"
-    },
-    {
-      "title": "インフルエンザの発生状況を更新しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html"
-    },
-    {
-      "title": "令和９年度厚生労働省関係税制改正について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78365.html"
-    },
-    {
-      "title": "令和９年度　厚生労働省機構・定員査定について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78322.html"
-    },
-    {
-      "title": "令和９年度厚生労働省所管予算案関係",
-      "link": "https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/index.html"
-    },
-    {
-      "title": "令和８年度厚生労働省第二次補正予算案の概要",
-      "link": "https://www.mhlw.go.jp/wp/yosan/yosan/26hosei/index.html"
-    },
-    {
-      "title": "令和９年度厚生労働科学研究費補助金（食品の安全確保推進研究推進事業）の公募について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78355.html"
     }
   ]
 }
