@@ -1,6 +1,18 @@
 {
   "厚労省": [
     {
+      "title": "第９回　医療扶助・健康管理支援等に関する検討会　議事録",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78407.html"
+    },
+    {
+      "title": "労働基準関係法令違反に係る公表事案",
+      "link": "https://www.mhlw.go.jp/kinkyu/151106.html"
+    },
+    {
+      "title": "医療費の地域差分析",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/database/iryomap/index.html"
+    },
+    {
       "title": "第４８回がん検診のあり方に関する検討会（議事要旨）",
       "link": "https://www.mhlw.go.jp/stf/newpage_78424.html"
     },
@@ -27,10 +39,6 @@
     {
       "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
       "link": "https://www.mhlw.go.jp/stf/newpage_78404.html"
-    },
-    {
-      "title": "がん検診ポータルサイトを新設しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html"
     },
     {
       "title": "職業紹介事業における職種別手数料、離職状況について",
@@ -111,14 +119,6 @@
     {
       "title": "インフルエンザに関する報道発表資料を更新しました",
       "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html"
-    },
-    {
-      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html"
-    },
-    {
-      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html"
     }
   ]
 }
